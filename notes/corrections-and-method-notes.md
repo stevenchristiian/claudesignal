@@ -14,13 +14,29 @@ Sept 16 and Sept 21 builds plus this run's own verification. Keep it current.
 ## 1. Repository and publishing
 
 
-- **2026-11-29 publish, AND IT IS A TWO-CUT BUILD IN WHICH BOTH RULES FIRED ON THE SESSION THE
+- **2026-11-29 publish, VERIFIED, AND IT IS A TWO-CUT BUILD IN WHICH BOTH RULES FIRED ON THE SESSION THE
   PREVIOUS BUILD COULD NOT READ.** **BTC -1.5 -> -1.6** on Nov 27 settling at **-$389.03M** against a
   **-$300M** bar (thirteenth firing), and **SOL -0.3 -> -0.4** on the Nov 23-27 week at about
   **-$3.97M** against a **+$5M** bar (eighth firing). **NEITHER CUT MOVES A BAND WORD**, and both were
   read back off the rendered `.bar-sub` node at 390 / 768 / 1440 as **−1.6 … cautious** and
-  **−0.4 … mildly cautious**. Commit, push and served-byte verification are recorded in
-  `notes/runs/2026-11-29-0200utc.md` §7.
+  **−0.4 … mildly cautious**. Commit `8068a59`, push `8287e4b..8068a59  main -> main`,
+  live md5 `ef2d8c5d0638bfb28599079de4c5be2f` at **68,800 bytes**, `cmp` against the repo file
+  **IDENTICAL**, `AS_OF` = `Nov 29, 2026, 02:00 UTC`, and `HEAD` = `main` = `origin/main` =
+  `8068a59`, each ref read in a **separate invocation** and confirmed against `git ls-remote origin
+  main` (`8068a59c289c7895882a668c31d398f4431dd2e7`). **Pages served the new build on the THIRD
+  25-second poll** — polls 1 and 2 returned the Nov 28 bytes at 68,777, so the **never report success
+  on exit status alone** rule earned its keep for a **NINETEENTH consecutive run.**
+  **THE SERVED BYTES WERE CHECKED FIELD BY FIELD RATHER THAN INFERRED FROM THE COMMIT:** all six
+  `macroScore` values read back off the live file as **-1.6, 0.4, -0.4, 0.0, -0.1, -0.1** — **both
+  cuts confirmed on the SERVED page**; all six `(id, symbol, name)` triples read back with
+  **`id: 'binancecoin'` present**; the banned-phrase grep re-run on the served bytes (**all six
+  counts 0**); `ROTATION_ASOF` read back **`Sept 5, 2026`**; both `class="asOf"` nodes present;
+  `class="disclaimer"` **0 nodes**; and the page fetched **TWICE independently** to the same md5.
+  **ALL THREE OTHER SERVED PAGES WERE RE-FETCHED** — `live1.html` (60,579 B), `live2.html`
+  (61,535 B) and `signal-deck-2026-09-21-0100utc.html` (49,910 B) each HTTP 200 and `cmp`
+  **IDENTICAL**. **The designated branch was pushed to the same commit and is identical to `main`, so
+  there is no diff to open a pull request from and none was opened. The push to `main` was NOT
+  rejected.**
   > **THE 11-28 REFUSAL TO SCORE A COIN COUNT IS VINDICATED BY A FACTOR OF TWENTY.** The only Friday
   > bitcoin figure available yesterday was **about -323 BTC / -$19.81M**, published, labelled, and
   > scored at nothing. **The settled dollar row is -$389.03M, 19.64x larger.** **A coin count and a
