@@ -15,7 +15,24 @@ Sept 16 and Sept 21 builds plus this run's own verification. Keep it current.
 
 
 - **2026-11-30 publish, VERIFIED, AND IT IS A SIX-HOLD BUILD WHOSE MOST IMPORTANT WORK WAS REFUSING TO
-  TREAT AN UNRUNNABLE TEST AS A PASSED ONE.** **PUBLISH_PLACEHOLDER**
+  TREAT AN UNRUNNABLE TEST AS A PASSED ONE.** Commit `e18f1f5`, push `75ffaba..e18f1f5  main -> main`,
+  live md5 `c6fe0be720f0fade0873b76f90235224` at **69,797 bytes**, `cmp` against the repo file
+  **IDENTICAL**, `AS_OF` = `Nov 30, 2026, 02:00 UTC`, and `HEAD` = `main` = `origin/main` =
+  `e18f1f5`, each ref read in a **separate invocation** and confirmed against `git ls-remote origin
+  main` (`e18f1f538517a1ac3af4d497cc804af354c883f8`). **Pages served the new build on the SECOND
+  25-second poll** — poll 1 returned the Nov 29 bytes at 68,800, so the **never report success on
+  exit status alone** rule earned its keep for a **TWENTIETH consecutive run.**
+  **THE SERVED BYTES WERE CHECKED FIELD BY FIELD RATHER THAN INFERRED FROM THE COMMIT:** all six
+  `macroScore` values read back off the live file as **-1.6, 0.4, -0.4, 0.0, -0.1, -0.1** — **six
+  holds confirmed on the SERVED page**; all six `(id, symbol, name)` triples read back with
+  **`id: 'binancecoin'` present**; the banned-phrase grep re-run on the served bytes (**all six
+  counts 0**); `ROTATION_ASOF` read back **`Sept 5, 2026`**; both `class="asOf"` nodes present;
+  `class="disclaimer"` **0 nodes**; **39 `date:` fields**; and the page fetched **TWICE
+  independently** to the same md5. **ALL THREE OTHER SERVED PAGES WERE RE-FETCHED** —
+  `live1.html` (60,579 B), `live2.html` (61,535 B) and `signal-deck-2026-09-21-0100utc.html`
+  (49,910 B) each HTTP 200 and `cmp` **IDENTICAL**. **The designated branch was pushed to the same
+  commit and is identical to `main`, so there is no diff to open a pull request from and none was
+  opened; `list_pull_requests` returns `[]`. The push to `main` was NOT rejected.**
   > **THE PRE-REGISTERED SOLANA RETRACTION COULD NOT BE RUN, AND THAT IS A THIRD OUTCOME.** The
   > 11-29 cut rested on a single-route Friday and the retraction was written down in advance: a
   > PUBLISHED NOV 23-27 weekly total above +$5M takes the cut off the page. **No route this build
