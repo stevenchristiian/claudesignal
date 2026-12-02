@@ -19,8 +19,23 @@ Sept 16 and Sept 21 builds plus this run's own verification. Keep it current.
   **-$423.45M / -$423.5M / -$424M** against a **-$300M** bar (fourteenth firing, clearing by
   **$123.45M** on the least favourable route, **224x** the $0.55M spread). **NO band word moved**, and
   the cut was read back off the rendered `.bar-sub` node at 390 / 768 / 1440 as **−1.7 … cautious**.
-  **Publish verification is recorded in the follow-up commit on this same build, after Pages served
-  the new bytes; see the run note §7 and the 2026-12-02 entry below.**
+  Commit `2e76fe0`, push `7325923..2e76fe0  HEAD -> main`, live md5
+  `6dc8d165678f5fed78f72261cb395ff7` at **72,529 bytes**, `cmp` against the repo file **IDENTICAL**,
+  `AS_OF` = `Dec 2, 2026, 02:00 UTC`, and `HEAD` = `main` = designated branch = `2e76fe0`, confirmed
+  against `git ls-remote origin main` (`2e76fe0a409fecd7fa2a7edbe82b619eaef2e72a`). **Pages served the
+  new build on the SECOND 25-second poll** — poll 1 returned the Dec 1 bytes at 70,486, so the **never
+  report success on exit status alone** rule earned its keep for a **TWENTY-FIRST consecutive run.**
+  **THE SERVED BYTES WERE CHECKED FIELD BY FIELD RATHER THAN INFERRED FROM THE COMMIT:** all six
+  `macroScore` values read back off the live file as **-1.7, 0.4, -0.4, 0.0, -0.1, -0.1** — **the cut
+  and five holds confirmed on the SERVED page**; all six `(id, symbol, name)` triples read back with
+  **`id: 'binancecoin'` present**; the banned-phrase grep re-run on the served bytes (**all six counts
+  0**); `ROTATION_ASOF` read back **`Sept 5, 2026`**; both `class="asOf"` nodes present;
+  `class="disclaimer"` **0 nodes**; **39 `date:` fields**; and the page fetched **TWICE independently**
+  to the same md5. **ALL THREE OTHER SERVED PAGES WERE RE-FETCHED** — `live1.html` (60,579 B),
+  `live2.html` (61,535 B) and `signal-deck-2026-09-21-0100utc.html` (49,910 B) each HTTP 200 and `cmp`
+  **IDENTICAL**. **The designated branch was pushed to the same commit and is identical to `main`, so
+  there is no diff to open a pull request from and none was opened. The push to `main` was NOT
+  rejected.**
   > **THE §9 HAZARD FIRED ON BOTH HALVES AGAIN.** Session start read **`HEAD` = `7325923`** with
   > **`origin/main` AND local `main` BOTH STALE at `798ce9d`**; one `git fetch origin main` advanced
   > `origin/main` (`798ce9d..7325923`) and `git branch -f main HEAD` advanced the local ref, each read
