@@ -21,7 +21,23 @@ Sept 16 and Sept 21 builds plus this run's own verification. Keep it current.
   margin of **+3.1042** against a **+2.7235** lift edge (ninth firing, first since Nov 18).
   **NEITHER MOVE MOVED A BAND WORD**, and both were read back off the rendered `.bar-sub` node at
   390 / 768 / 1440 as **−1.8 … cautious** and **+0.1 … balanced**.
-  __PUBLISH_FACTS__
+  Commit `7e20f6f`, push `8b36ce5..7e20f6f  main -> main`, live md5
+  `bc59e21385da0d045991525b50abb7c1` at **73,941 bytes**, `cmp` against the repo file **IDENTICAL**,
+  `AS_OF` = `Dec 3, 2026, 02:00 UTC`, and `HEAD` = `main` = designated branch = `7e20f6f`, confirmed
+  against `git ls-remote origin main` (`7e20f6f850233b9a978cbf0eee917ac85ab4e5a3`). **Pages served the
+  new build on the SECOND 25-second poll** — poll 1 returned the Dec 2 bytes at 72,529, so the **never
+  report success on exit status alone** rule earned its keep for a **TWENTY-SECOND consecutive run.**
+  **THE SERVED BYTES WERE CHECKED FIELD BY FIELD RATHER THAN INFERRED FROM THE COMMIT:** all six
+  `macroScore` values read back off the live file as **-1.8, 0.4, -0.4, 0.1, -0.1, -0.1** — **both
+  moves and four holds confirmed on the SERVED page**; all six `(id, symbol, name)` triples read back
+  with **`id: 'binancecoin'` present**; the banned-phrase grep re-run on the served bytes (**all six
+  counts 0**); `ROTATION_ASOF` read back **`Sept 5, 2026`**; both `class="asOf"` nodes present;
+  `class="disclaimer"` **0 nodes**; **39 `date:` fields**; and the page fetched **TWICE independently**
+  to the same md5. **ALL THREE OTHER SERVED PAGES WERE RE-FETCHED** — `live1.html` (60,579 B),
+  `live2.html` (61,535 B) and `signal-deck-2026-09-21-0100utc.html` (49,910 B) each HTTP 200 and `cmp`
+  **IDENTICAL**. **The designated branch was pushed to the same commit and is identical to `main`, so
+  there is no diff to open a pull request from and none was opened. The push to `main` was NOT
+  rejected.**
   > **THE §9 HAZARD FIRED ON BOTH HALVES AGAIN.** Session start read **`HEAD` = `8b36ce5`** with
   > **`origin/main` AND local `main` BOTH STALE at `798ce9d`**; one `git fetch origin main` advanced
   > `origin/main` (`798ce9d..8b36ce5`) and `git branch -f main HEAD` advanced the local ref, each read
