@@ -20,9 +20,25 @@ Sept 16 and Sept 21 builds plus this run's own verification. Keep it current.
   flow, BTC Fed, BTC transit, ETH flow pair + roadmap, SOL weekly flow, BNB relative and the
   unwritten HYPE flow branch, and a grep over §3 for a drawdown or tape threshold returns **nothing**.
   **The deepest previous BTC daily reading across 163 published rows is -8.2849%, so today beats it
-  by 3.5176 points** — checked, not asserted. Commit `PLACEHOLDER_COMMIT`, live md5
-  `PLACEHOLDER_MD5` at **PLACEHOLDER_BYTES bytes**, `cmp` against the repo file **IDENTICAL**,
-  `AS_OF` = `Dec 4, 2026, 02:00 UTC`.
+  by 3.5176 points** — checked, not asserted. Commit `d0f2c31`, push `3349dc6..d0f2c31  HEAD -> main`, live md5
+  `4719a18620212c0e106b495c845e2bae` at **74,723 bytes**, `cmp` against the repo file **IDENTICAL**,
+  `AS_OF` = `Dec 4, 2026, 02:00 UTC`, and `HEAD` = `main` = designated branch = `d0f2c31`, confirmed
+  against `git ls-remote origin main` (`d0f2c31cd64fd072b031ab9716903c88bfbddbc0`). **Pages served
+  the new build on the SECOND 25-second poll** — poll 1 returned the Dec 3 bytes at 73,941, so the
+  **never report success on exit status alone** rule earned its keep for a **TWENTY-THIRD consecutive
+  run.**
+  **THE SERVED BYTES WERE CHECKED FIELD BY FIELD RATHER THAN INFERRED FROM THE COMMIT:** all six
+  `macroScore` values read back off the live file as **-1.8, 0.4, -0.4, 0.1, -0.1, -0.1** — **SIX
+  HOLDS CONFIRMED ON THE SERVED PAGE**; all six `(id, symbol)` pairs read back with
+  **`id: 'binancecoin'` present**; the banned-phrase grep re-run on the served bytes (**all six
+  counts 0**); `ROTATION_ASOF` read back **`Sept 5, 2026`**; both `class="asOf"` nodes present;
+  `class="disclaimer"` **0 nodes**; **39 `date:` fields**; and the page fetched **TWICE independently**
+  to the same md5. **The committed blob was also confirmed byte-identical to the validated working
+  file before the push.** **ALL THREE OTHER SERVED PAGES WERE RE-FETCHED** — `live1.html`
+  (60,579 B), `live2.html` (61,535 B) and `signal-deck-2026-09-21-0100utc.html` (49,910 B) each
+  HTTP 200 and `cmp` **IDENTICAL**. **The designated branch was pushed to the same commit and is
+  identical to `main`, so there is no diff to open a pull request from and none was opened. The push
+  to `main` was NOT rejected.**
   > **THE §9 HAZARD DID NOT FIRE, WHICH IS WORTH RECORDING BECAUSE IT HAS FIRED ON TWENTY-EIGHT OF
   > THE LAST THIRTY-FOUR RUNS.** Session start read **`HEAD` = `main` = `origin/main` = `3349dc6`**
   > with **no fetch needed**, confirmed against `git ls-remote origin main`. **The live bytes already
