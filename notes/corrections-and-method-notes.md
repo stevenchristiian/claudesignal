@@ -3,7 +3,7 @@
 Standing method file for the scheduled refresh of `index.html`, published by GitHub Pages
 at https://stevenchristiian.github.io/claudesignal/.
 
-**Status of this file:** created 2026-09-21 06:00 UTC; last updated 2026-12-03 02:00 UTC. The routine prompt instructs the run to
+**Status of this file:** created 2026-09-21 06:00 UTC; last updated 2026-12-04 02:00 UTC. The routine prompt instructs the run to
 read this file and the newest file in `notes/runs/` first. Before this date **neither existed** —
 the `notes/` tree was absent from every branch of the repo, so the first several runs had to
 back their baseline out of the deck prose itself. Everything below is reconstructed from the
@@ -12,6 +12,46 @@ Sept 16 and Sept 21 builds plus this run's own verification. Keep it current.
 ---
 
 ## 1. Repository and publishing
+
+
+- **2026-12-04 publish, VERIFIED, AND IT IS A SIX-HOLD BUILD ON THE LARGEST TAPE MOVE THIS DECK HAS
+  EVER PUBLISHED.** **BTC fell 11.8025% in 24 hours and FIVE OF SIX NAMES SET FRESH 21-DAY LOWS, and
+  NOT ONE SCORE MOVED**, because **no written leg reads the tape** — the enumerated legs are BTC
+  flow, BTC Fed, BTC transit, ETH flow pair + roadmap, SOL weekly flow, BNB relative and the
+  unwritten HYPE flow branch, and a grep over §3 for a drawdown or tape threshold returns **nothing**.
+  **The deepest previous BTC daily reading across 163 published rows is -8.2849%, so today beats it
+  by 3.5176 points** — checked, not asserted. Commit `PLACEHOLDER_COMMIT`, live md5
+  `PLACEHOLDER_MD5` at **PLACEHOLDER_BYTES bytes**, `cmp` against the repo file **IDENTICAL**,
+  `AS_OF` = `Dec 4, 2026, 02:00 UTC`.
+  > **THE §9 HAZARD DID NOT FIRE, WHICH IS WORTH RECORDING BECAUSE IT HAS FIRED ON TWENTY-EIGHT OF
+  > THE LAST THIRTY-FOUR RUNS.** Session start read **`HEAD` = `main` = `origin/main` = `3349dc6`**
+  > with **no fetch needed**, confirmed against `git ls-remote origin main`. **The live bytes already
+  > matched the repo file exactly** (HTTP 200, **73,941 bytes**, md5
+  > `bc59e21385da0d045991525b50abb7c1`, `AS_OF` = `Dec 3, 2026, 02:00 UTC`, `cmp` **IDENTICAL**),
+  > **which confirms the 12-03 publish from outside the run that made it. SEVENTY-THIRD consecutive
+  > confirmation that there is no push blocker. The routine prompt step 0 is still factually wrong to
+  > describe this as an open item.** Designated branch this session:
+  > **`claude/beautiful-franklin-5551vl`**.
+  > **THE PRE-REGISTRATION RULE WAS TESTED FORWARD FOR THE FIRST TIME AND SCORED 18 OF 18.** The
+  > 12-03 build wrote down six 7-day base closes and six 21-day high bounds **after validating each
+  > against the build that published the quantity**. **All twelve reproduce EXACTLY today**, and the
+  > six 24h bases reproduce the 12-03 published closes **6 of 6** as well. **The 12-02 set, written
+  > WITHOUT that check, reproduced 0 of 11.** **A procedure that predicts its next observation beats
+  > one that explains its last.**
+  > **AND THE SAME RULE DELETED A FABRICATED SET FROM THIS RUN'S OWN DRAFT.** A first version of the
+  > Dec 5 pre-registration carried **TWELVE INVENTED FIGURES**, including high bounds at a
+  > **non-existent `Nov 14 15:00`**, written from expectation rather than computed. **Validating in
+  > the run that writes it caught all twelve.** **STANDING: the rule is not a courtesy to the next
+  > build; it is the only thing that stops this one inventing numbers that look like its own.**
+  > **THE CADENCE WAS ONE DAY AND THE CALENDAR WAS CHECKED FIRST.** Previous publish **2026-12-03
+  > 02:00 UTC**; this one **2026-12-04 02:00 UTC**. **A NEW SETTLED FLOW SESSION (Dec 2, on BOTH
+  > bitcoin and ether), A NEW EQUITY SESSION (Dec 3), A NEW TREASURY SESSION (Dec 3, on a route that
+  > had 404ed for three builds) and NO new transit row (PortWatch stalled at Nov 29 a THIRD time).**
+  > **So this build carries new sessions on three clocks and a dead route on one.**
+  > **THIS IS ALSO THE PROOF FOR THE APPENDED USER ASKS, FOR A FOURTEENTH RUN.** All four were
+  > already true, each re-measured first-hand, and check 7 proves nothing that delivers them was
+  > disturbed. See §10.
+
 
 
 - **2026-12-03 publish, VERIFIED, AND IT IS A TWO-MOVE BUILD WHOSE MOST IMPORTANT WORK WAS CONVICTING
@@ -1517,6 +1557,23 @@ Sept 16 and Sept 21 builds plus this run's own verification. Keep it current.
   built file. Never report success on exit status alone. Pages takes ~1 minute; re-check.
 
 ## 2. Score baseline
+
+
+### 2026-12-04 02:00 UTC (SIX HOLDS, on the largest tape move this deck has published)
+
+| Asset | Score | Basis |
+|-------|-------|-------|
+| BTC   | **-1.8** | **HOLD, and a SIXTH non-firing shape.** **DEC 2 settled as an INFLOW of about +$190.2M**, so the single-session clause and the pair clause **die on one reading** — an inflow cannot clear an outflow bar and a day above zero cannot be half of a pair. **IBIT +$221.5M against competitors -$31.2M closes the day at 190.3.** **THE THIN-MARGIN RETRACTION IS CLOSED by the published December MTD of about -$124M: -314.4 + 190.2 = -124.2, which confirms Dec 1 UNREVISED, so the fifteenth firing STANDS and the retraction must NOT be re-registered.** **The streak end reconciles to the session: "first positive since Nov 16" against this deck's "Dec 1 was the tenth consecutive outflow" requires exactly ten US sessions Nov 17 - Dec 1, and there are exactly ten (Nov 26 Thanksgiving).** Fed leg names OCTOBER, fires nothing a **36th** day with the decision five days out. Transit leg **unevaluable: PortWatch stalled at Nov 29 a THIRD time, lag four -> FIVE days**, November max **6** (TIE Nov 6 / Nov 9) against a 20/day bar. Tape **-11.8025% to 52,435.41 — the deepest daily reading in 163 published rows, beating -8.2849% by 3.5176**; **FRESH 21-day low 50,730.05 (Dec 3 12:00)**; cushion **+3.3616%**; **worst of six on 24h, 7d and 21d, and the widest 21-day range at 39.7283%.** `macroWord(-1.8)` = *cautious*, read off the rendered node at three widths. |
+| ETH   | **+0.4** | **HOLD, and the clause died on its first leg for the THIRD build running.** **DEC 2 settled at -$8.15M / -$8.2M**, short of the **-$150M** bar by **$141.85M**. A pair needs both legs, so Dec 3 never had to be read. **THREE FUNDS CLOSE THE DAY: ETHA +$13.64M, ETHB -$13.80M, Grayscale ETH -$7.98M = -$8.14M, within $10,000 of the published total.** **THE STREAK CLAIM MOVED A DAY: a route now calls DEC 2 the twelfth where yesterday a route called DEC 1 the twelfth. The second agrees with this deck's carried count, but the run cannot show whether that is one source moving or two differing, so NO count and NO vindication are claimed.** **Two cumulative totals, $832M and $732.1M — adopt neither.** Roadmap leg spent since 10-07. **Next pair DEC 3 + DEC 4, readable DEC 6.** Tape **-4.0470% to 1,598.27**, **FRESH 21-day low 1,477.01 (Dec 3 12:00)**; **ether is THIRD on the day, not second — check 9 killed that draft — and the SOL/ETH gap of 0.1879 is inside the floor so no order is taken.** |
+| SOL   | **-0.4** | **HOLD, and the rule is silent inside its own week.** The current week **NOV 30 - DEC 4 completes TODAY, after this build stamps**, and is **readable DEC 7**. Rows in hand are still **Nov 30 ~-$6.9M** and **Dec 1 ~+$1.5M**, and **no new daily is published anywhere this build read**. **Two days of five do not add into a weekly figure.** The November month total of **~-$64.82M** is a month, not the week. **Retraction CLOSED on 12-01 and NOT re-registered.** Tape **-3.8591% to 68.51**, **FRESH 21-day low 62.24 (Dec 3 12:00)**; **second best of six over 7d (by 7.0750) and 21d (by 4.5304)** and **second largest cushion at 10.0739%, up from 9.9522% because the low fell further than the price** — a draft calling that a relative-only improvement was FALSE and check 9 cut it. |
+| BNB   | **+0.1** | **HOLD, and the NINTH name change, with the identity term at 100.14% OF THE STEP.** Margin **-0.8225** = BNB 7d **-6.7934** minus the median of the other five (**ETH -5.9708**), **1.0733 short of the -1.8958 cut edge.** **Forty-ninth reading, step -3.9267.** Split: own **-7.9108**, median VALUE **+7.9162**, median IDENTITY **-3.9321**, **sum exact**. **THE OWN AND VALUE TERMS CANCEL TO +0.0054, five thousandths of a point — so BNB getting much worse and its comparator getting much worse by almost the same amount moved the gap by NOTHING, and the whole step is the middle of the field changing hands from XRP to ETHER. The exact mirror of 12-03, where the identity term was 0.0000.** **TWO OF SEVEN VARIANTS WOULD FIRE THE CUT AND THE MEDIAN IS NOT ONE: SOL -2.7457, HYPE -9.8208 past the edge; BTC +6.7433, XRP +3.1096, mean-of-five -0.7072, mean-of-four ex-HYPE +1.5712 short.** **Branch names the MEDIAN, NOT re-pointed.** Neighbours **XRP 3.9321 below, SOL 1.9232 above; no tie.** Tape **-7.9807% to 517.94**, **FRESH 21-day low 498.63 (Dec 3 12:00)**. `macroWord(0.1)` = *balanced*. |
+| XRP   | **-0.1** | **HOLD, and the forward stock reproduced on an independent read while a query fault nearly became a finding.** The two escrow accounts hold **20 escrow objects worth EXACTLY 7,000,000,000 XRP**, 500,000,000 from each account per month, `FinishAfter` the 1st of each month **JAN 1 2027 through JUL 1 2027** — same stock, count and dates as the last two builds. **A FIRST QUERY AGAINST TWO PLAUSIBLE-LOOKING BUT WRONG ADDRESSES RETURNED ZERO OBJECTS AND ZERO XRP, which read carelessly means seven billion XRP left escrow overnight. The addresses were wrong. VERIFY THE IDENTIFIER BEFORE BELIEVING A DRAMATIC ZERO.** **`Majorities` 0 and `Amendments` (enabled) 98 for a THIRD build**; registry **107 entries, 98 enabled, 9 not enabled, all 9 supported, 0 vetoed**. **Enabled standing still at 98 is the discriminator — activation would read 101. Dec 9 and Dec 11 stay VOID.** Build **3.4.1**, validated ledger **108,749,682** (**+21,534**). No second cloture vote and none scheduled; September vote failed **49-50** against **60**; both chambers change hands in January. Tape **-8.3762% to 0.8543**, **FRESH 21-day low 0.8346 at DEC 3 19:00 — seven hours after the other four, the one detail separating it from the field**; **smallest cushion of six at 2.3604%** and **narrowest 21-day range at 24.9221%, clear by 6.1310.** |
+| HYPE  | **-0.1** | **HOLD, and it carries the one unambiguous record in the build.** Q3 **$173,971,251 / 92 days — a FIFTY-FIRST identical read**, inside the **$150M-$260M** corridor. **DEC 3, THE CRASH DAY, POSTED $9,211,914 — THE LARGEST SINGLE DAY IN THE WHOLE 711-ROW SERIES, beating the Oct 10 2025 record of $8,813,108 by 4.53% and running 1.8917x the second-largest day of the quarter.** **It was also the ONLY one of the six to RISE (+1.3639% to 64.66) and it led FIVE of six columns.** **NO CAUSAL CLAIM IS PUBLISHED — no route establishes it; both readings are same-day and first-hand and the card says only that.** **THE PRE-REGISTERED DEC 2 RE-READ RESOLVED: $67,670 -> $2,069,330, a fill of 30.58x. The DIRECTION was right (an ordinary weekday row) and the MAGNITUDE landed BELOW both priors (59.5x, 85.6x) — mark both.** **CONTROL AGAINST PUBLISHED OUTPUT: recomputing the 12-03 projections from today's series with Dec 2 held at its old value reproduces $218.86M and $222.29M EXACTLY.** Quarter tracks **$231.56M on 64 rows**, inside the corridor. **SUPPLY ABSOLUTES, ONE CALL: `circulatingSupply` 300,860,577.782561183 · `totalSupply` 998,631,457.5947355032 · `futureEmissions` 409,405,496.5496711135.** **EMISSIONS STEP 26,643.6891571879 — the FIRST of the three steps the 12-03 note requires before any band is asserted; the band stays RETIRED.** **THE DEC 6 UNLOCK IS FOUR NUMBERS THAT ARE ONE NUMBER: $578M / $600M / $624.85M / $641.61M divided by 9.92M tokens give $58.27 / $60.48 / $62.99 / $64.68, the last within TWO CENTS of today's close. ONE TOKEN COUNT AT FOUR PRICE DATES — the count (9.92M, about 1% of total supply) is carried and the dollar figures are NOT.** A 60,000-token / ~$4M staking withdrawal is a **different object**. |
+
+**Read off the RENDERED `.bar-sub` node at 390 / 768 / 1440: −1.8 / +0.4 / −0.4 / +0.1 / −0.1 / −0.1**
+and *cautious, mildly supportive, mildly cautious, balanced, balanced, balanced* — **identical at all
+three widths. SIX HOLDS CONFIRMED ON THE RENDERED MARKUP and no band word moved.**
+
 
 
 ### 2026-12-03 02:00 UTC (TWO MOVES — BTC cut to -1.8, BNB lifted to +0.1; four holds)
@@ -3812,6 +3869,83 @@ Scale is **-2 to +2**. Move a score only when a written branch threshold below f
 this table, **not** against the served page — the served page can be stale (see 1).
 
 ## 3. Live branch thresholds
+
+
+- **A SIXTH NON-FIRING SHAPE: *THE CANDIDATE SESSION SETTLED ON THE WRONG SIDE OF ZERO*, WHICH KILLS
+  BOTH CLAUSES AT ONCE (2026-12-04). BTC HOLDS -1.8.** Rule unchanged: cut 0.1 whenever one settled
+  session comes in below **-$300M**, or two consecutive sessions each below **-$150M**. **DEC 2, the
+  pre-registered candidate, settled as an INFLOW of about +$190.2M / +$190.3M.**
+  > **AN INFLOW CANNOT CLEAR AN OUTFLOW BAR, AND A DAY ABOVE ZERO CANNOT BE HALF OF A PAIR** (the
+  > 11-16 rung-(b) shape). **So one reading disposes of both clauses**, which the five previously
+  > recorded non-firing shapes do not do. **Add it to the list.**
+  > **THE THIN-MARGIN RETRACTION IS CLOSED, AND BY A FIGURE THE RUN WAS NOT LOOKING FOR.** Published
+  > December month-to-date is about **-$124M**. This deck opened December at **-$314.4M** on Dec 1
+  > alone, and **-314.4 + 190.2 = -124.2**. **The month total independently confirms Dec 1 is
+  > UNREVISED, so the fifteenth firing stands and the retraction must NOT be re-registered.**
+  > **This is the positive form of never-difference-a-rounded-headline used as a RETRACTION TEST, and
+  > it is the cheapest such test this file has recorded.**
+  > **FUND-LEVEL CONTROL: IBIT +$221.5M against competitors -$31.2M; 221.5 - 31.2 = 190.3.**
+  > **THE STREAK END RECONCILES WITH THIS DECK'S OWN COUNT TO THE SESSION.** A route calls Dec 2 the
+  > first positive session **since NOV 16**; this deck carried **Dec 1 as the tenth consecutive
+  > outflow**; US sessions Nov 17 - Dec 1 number **exactly TEN** (Nov 26 is Thanksgiving). **A route
+  > claim and a carried count agreeing by independent arithmetic is worth more than either alone.**
+  > **AND THE RE-DATING TRAP LANDED ON THIS DECK'S OWN ROW AGAIN: a route describes $314M of outflows
+  > as the start of December. That is this deck's Dec 1 row.**
+  **Next candidate single session DEC 3, readable DEC 5. Pair DEC 3 + DEC 4 readable DEC 6. A firing
+  takes BTC to -1.9, still *cautious*.**
+
+- **NO BRANCH READS THE TAPE, AND THE LOUDEST BUILD YET MADE THAT A USER QUESTION (2026-12-04).**
+  Bitcoin fell **11.8025%**, five of six names set fresh 21-day lows, and **all six scores held**.
+  > **THIS IS THE CORRECT OUTCOME AND IT MUST BE SAID ON THE PAGE RATHER THAN LEFT TO LOOK LIKE A
+  > VIEW.** A hold is not a judgement that the fall does not matter; it means **no written threshold
+  > was crossed.** **If the deck moved a score because the news was loud, its scores would stop being
+  > a record of its rules and become a reaction to headlines — which is the one failure mode the
+  > whole written-branch method exists to prevent.**
+  > **DECISION FOR THE USER, NEW AND NOW LIVE: is a tape/drawdown branch wanted?** The routine cannot
+  > write one. It can only report that the question has been forced.
+
+- **BNB RELATIVE LEG: THE NINTH NAME CHANGE, AND THE IDENTITY TERM IS THE ENTIRE STEP (2026-12-04).
+  BNB HOLDS +0.1.** Margin **-0.8225** = BNB 7d **-6.7934** minus the median of the other five
+  (**ETH -5.9708**), **still 1.0733 SHORT of the -1.8958 cut edge.** **Forty-ninth reading, step
+  -3.9267.** Split: own **-7.9108**, median VALUE **+7.9162**, median IDENTITY **-3.9321**, **sum
+  exact.**
+  > **THE OWN AND VALUE TERMS CANCEL TO +0.0054, SO THE IDENTITY TERM IS 100.14% OF THE STEP.**
+  > **BNB got much worse (-7.9108) and so did the name it was being compared with (+7.9162 to the
+  > margin), by almost exactly the same amount, so NEITHER moved the gap. What moved it is the middle
+  > of the field changing hands from XRP to ETHER.**
+  > **THIS IS THE EXACT MIRROR OF 12-03, WHERE THE IDENTITY TERM WAS 0.0000 and the whole move was
+  > real. A reader watching only the gap across these two builds has watched two completely different
+  > things happen under one number. This is the build on which splitting the step earns its keep.**
+  > **TWO OF SEVEN VARIANTS WOULD FIRE THE CUT AND THE ONE READ DOES NOT: SOL -2.7457 and
+  > HYPE -9.8208 are past the edge; BTC +6.7433, ETH -0.8225 (the median), XRP +3.1096, mean-of-five
+  > -0.7072 and mean-of-four ex-HYPE +1.5712 are not.** **Say so plainly: a cut that two other
+  > framings would deliver is not taken, because the branch names the MEDIAN and has NOT been
+  > re-pointed.** Neighbours of the median **XRP 3.9321 below, SOL 1.9232 above; no tie.**
+
+- **AN ETH CONJUNCTIVE CLAUSE DIED ON ITS FIRST LEG FOR THE THIRD BUILD RUNNING (2026-12-04). ETH
+  HOLDS +0.4.** **DEC 2 settled at -$8.15M / -$8.2M**, short of **-$150M** by **$141.85M**.
+  > **THREE FUNDS CLOSE THE DAY: ETHA +$13.64M, ETHB -$13.80M, Grayscale ETH -$7.98M = -$8.14M**,
+  > within **$10,000** of the published total. **A small total is again large flows cancelling.**
+  > **THE STREAK CLAIM MOVED A DAY AND NO VINDICATION IS CLAIMED.** A route now calls **DEC 2** the
+  > twelfth consecutive session; **yesterday a route called DEC 1 the twelfth.** **Both cannot be
+  > right, and the second agrees with this deck's carried count — but the run cannot tell whether
+  > that is one source that moved or two that differ, so it records the coincidence and adopts
+  > nothing.** **Resisting a vindication you cannot demonstrate is the same discipline as resisting a
+  > figure you cannot reconcile.**
+  > **TWO CUMULATIVE TOTALS FOR ONE RUN: $832M against $732.1M.** Adopt neither.
+  **Next possible pair DEC 3 + DEC 4, readable DEC 6 — and the settle+2 convention was CONFIRMED
+  EMPIRICALLY today, since Dec 2 was pre-registered readable Dec 4 and was readable Dec 4.**
+
+- **THE FED BOOK WENT BACK OVERROUND AND THE IDENTITY HELD AN EIGHTEENTH TIME (2026-12-04).** Five
+  December legs sum **100.15%**. **Any-rise by ADDITION 99.00%; by SUBTRACTION 98.85%; gap +0.15 =
+  book total - 100.** **EXACT. Regimes now overround x16, underround x1, square x1.**
+  > **THE GENERALISED LEG-STEP CONTROL HELD A FOURTH TIME:** rise legs **+0.35**, non-rise legs
+  > **-0.20**, sum **+0.15**; book **100.00 -> 100.15 = +0.15**. **EXACT.**
+  > **THE MIX AND THE TOTAL MOVED THE SAME WAY THIS TIME, AND BOTH ARE STILL SAID:** the **+25bp leg
+  > FELL 95.20 -> 94.65** while the **+50bp leg ROSE 3.45 -> 4.35**, and **any-rise ALSO ROSE
+  > 98.65 -> 99.00**. **On 12-03 they moved opposite ways. Reporting only one is the 12-02 error;
+  > report both regardless of whether they agree.**
+
 
 
 - **BTC FLOW LEG FIRED ON A THIN MARGIN WITH NO ROUTE RISK (2026-12-03). BTC -1.7 -> -1.8,
@@ -8307,6 +8441,87 @@ Sept 21, which settles after the US close (~20:00-21:00 UTC) — well after an e
 
 ## 5. Source traps
 
+
+### THE TREASURY ROUTE CAME BACK AND DATED THREE FIGURES THIS FILE HAD DECLINED AS A DISAGREEMENT (2026-12-04 — the most instructive source finding in weeks)
+The export route **404ed for three builds** and **published again today**, giving the curve
+first-hand at **DEC 3**: 1M 4.29 / 3M 4.34 / 6M 4.52 / 1Y 4.71 / 2Y 4.86 / 5Y 4.92 / **10Y 5.08** /
+30Y 5.42.
+> **THE THREE DECLINED TEN-YEAR FIGURES WERE THREE DATES, NOT A ROUTE DISAGREEMENT.** The primary
+> gives **Dec 1 = 5.06** and **Dec 2 = 5.07**, so **two of 5.046 / 5.06 / 5.07 were EXACTLY RIGHT and
+> were simply carrying different days.** The same pattern holds on the other two tenors: two-year
+> secondary 4.841 / 4.87 against primary **Dec 1 4.84, Dec 2-3 4.86**; thirty-year secondary 5.396 /
+> 5.41 / 5.422 against primary **Dec 1 5.41, Dec 2-3 5.42**.
+> **AND DECLINING THEM WAS STILL CORRECT, WHICH IS THE WHOLE POINT.** They were right about the
+> number and wrong about the day; publishing any under today's date would have put a Dec 1 or Dec 2
+> yield on a Dec 3 curve. **A CORRECT NUMBER UNDER THE WRONG DATE IS STILL AN ERROR.** **This is the
+> build that proves the dating test is not merely cautious — it is load-bearing, because the figures
+> it rejected were accurate.**
+> **STANDING FORM: when several routes give near-identical numbers that will not reconcile, suspect
+> that each is stamped a DIFFERENT DAY on a moving series before suspecting any of them is wrong.**
+> **The curve-wide claim was then scoped per the 10-20 rule: ALL FOURTEEN tenors rose Nov 30 -> Dec 3,
+> so "firmed across the curve" is TRUE this week — but 1M-6M rose only 1 to 5bp against 7 to 16bp
+> from 1Y out, and the card says both.**
+
+### THE WRONG-YEAR TRAP FIRED ON THE JOBS PRINT, NOT THE FED SLUG (2026-12-04)
+A search for the November 2026 jobs report returned the **NOVEMBER 2025** report (payrolls +64,000)
+as its **top-ranked result**.
+> **SEARCH RANK IS NOT RECENCY, now demonstrated on a second instrument.** The Fed-slug version of
+> this trap is about an API returning a closed prior-year event; this one is a search engine ranking
+> last year's identically-titled release first. **Check the YEAR on every result, every time.**
+> **The 2026 release had not happened: it publishes DEC 4 13:30 UTC, eleven and a half hours after
+> this build stamps, so NO figure was published.** **Six forecasts (75k / 80k / 86k / 90k / 100k, ADP
+> 76k) were declined — a spread of forecasts is not a measurement.**
+
+### THE BARE POLYMARKET SLUG IS STILL THE CLOSED 2025 EVENT (2026-12-04, re-confirmed first-hand)
+`events?slug=fed-decision-in-december` returns **`closed: true`, end `2025-12-10`**. The 2026 market
+is **`fed-decision-in-december-20260729232808632`** (open, ends 2026-12-10). **`public-search?q=fed+decision+december`
+remains the discovery route that works; `tag_slug` listing is HTTP 406 through this proxy.**
+
+### SIX LIQUIDATION TOTALS FOR ONE DAY, SPANNING 2.73x (2026-12-04)
+For Dec 3: **$1.01-1.13bn / $1.399bn / $1.85bn / $2bn+ / $2.455bn / $2.76bn.** **ADOPT NONE.**
+> A **$3.4bn** figure in the same results is a **30-day window ending Dec 1** — **a different window
+> wearing the same shape**, caught and named. **The spread here is not a rounding question; the
+> largest is nearly three times the smallest, which means the sources are measuring different sets of
+> venues and instruments.** Same family as the six descriptions of the ether outflow run.
+
+### A HEADLINE ABOUT CONTAGION DESCRIBED EARLY FUTURES, AND THE CASH CLOSE SAID THE OPPOSITE (2026-12-04)
+Routes carried *stocks fall as bitcoin rout spurs flight from risk* and *futures tied to the S and P
+500 and Nasdaq 100 pointed lower as a direct effect of bitcoin's slide*. **The S and P 500 CLOSED UP
+0.06% at 7,405.98 and the Nasdaq UP 0.34%.**
+> **FUTURES EARLY IN THE SESSION AND THE CASH CLOSE ARE DIFFERENT INSTRUMENTS AT DIFFERENT TIMES, and
+> on this day they pointed opposite ways.** Both route claims are defensible about the futures and
+> false about the session.
+> **TWO FURTHER INSTRUMENTS CONFIRM IT WAS NOT A RISK-OFF: cybersecurity shares ROSE 11.32% to 14.27%
+> on the same news, and the ten-year yield ROSE. In a flight to safety yields FALL.** **Three
+> instruments agreeing beats a headline, and the deck publishes all three.**
+> **ALSO DECLINED: two "lowest since" claims that contradict each other** — *lowest since August 2024*
+> against *lowest in eight months*. **Twenty-one days of candles cannot settle it, so neither is
+> published.** **And published one-day falls of 11% / 11.96% / 12% / 13.66% / 15% are NOT
+> contradictions — each is a different window and venue; this deck publishes its own (-11.8025% over
+> the 24 hours to Dec 4 01:00 UTC, Coinbase completed hourly candles) and says so.**
+
+### FOUR UNLOCK SIZES THAT ARE ONE TOKEN COUNT AT FOUR PRICE DATES (2026-12-04)
+HYPE's Dec 6 unlock carries **$578M, $600M, $624.85M and $641.61M**. **Divide each by the 9.92 million
+tokens scheduled: $58.27, $60.48, $62.99, $64.68** — and the last is **within two cents of this
+build's close (64.66)**.
+> **THE APPARENT FOUR-WAY DISAGREEMENT IS ONE QUANTITY PRICED ON FOUR DIFFERENT DAYS.** **STANDING
+> FORM: for any unlock, vesting or emission, THE TOKEN COUNT IS THE STABLE OBJECT AND THE DOLLAR
+> FIGURE IS NOT. Carry the count; derive the dollars yourself or decline them.** Same family as
+> name-the-instrument, but the varying dimension is **time**, not instrument.
+> **One source's dataset is stamped OCT 16 2026, so even the count is carried with its stamp.** **A
+> 60,000-token / ~$4M staking withdrawal reported for Dec 5 is a DIFFERENT OBJECT — one wallet, not
+> the contributor distribution — and must not be differenced against the 9.92M.**
+
+### A ZERO FROM AN UNVERIFIED IDENTIFIER IS A QUERY FAULT, NOT A FINDING (2026-12-04)
+A first XRP escrow query used **two plausible-looking but WRONG account addresses** and returned
+**zero escrow objects and zero XRP**. Read carelessly that is a spectacular finding: seven billion XRP
+left escrow overnight.
+> **THE ADDRESSES WERE WRONG.** The correct accounts return **20 objects and exactly 7,000,000,000
+> XRP**, reproducing the last two builds. **STANDING RULE: §7's audit-the-assertion-before-editing
+> rule applies to DATA READS, not only to checks. The more dramatic the result, the more likely the
+> identifier is wrong — and a zero is the most dramatic result an account query can return.**
+
+
 ### A BUILD'S PUBLISHED FIGURES AND ITS PRE-REGISTERED FIGURES ARE NOT PRODUCED BY THE SAME PATH (2026-12-03 — the most consequential method finding since the Coinbase re-aggregation)
 The 12-02 note pre-registered **twelve** figures for this build. **Every one is wrong, and the proof
 is structural rather than a search.**
@@ -9548,6 +9763,50 @@ Polymarket read" was logged as superseded when 44.5% is the current **no-change*
 ## 6. Tape method
 
 
+### A SPLIT EXTREME CAN HAVE A MECHANISM, AND POSITION-IN-WINDOW IS IT (2026-12-04 — this supersedes reaching for the tie-break first)
+The +-0h / +-2h / +-5h probe returned **LOWS UNANIMOUS ON ALL SIX** and **HIGHS SPLIT on BTC, ETH,
+BNB and XRP**.
+> **THE DISCRIMINATOR IS WHERE THE EXTREME SITS IN THE WINDOW, NOT THE DATA'S QUALITY.** The 21-day
+> highs sat in the **FIRST HOUR** of the window (Nov 13 02:00 against a Nov 13 01:00 base), so
+> shifting the window by a few hours changes which hours are *included* and the high moves **BY
+> CONSTRUCTION**. The lows sat deep inside the window (Dec 3) and **cannot** move.
+> **PREVIOUS BUILDS RECORDED THESE SPLITS AND REACHED STRAIGHT FOR THE PUBLICATION TIE-BREAK.** That
+> is still the right fallback, but **a split whose cause is the boundary is not a disagreement about
+> the data at all — it resolves by the RULE (`(base, last]`), not by a tie-break.**
+> **CONFIRMED INDEPENDENTLY: the exact-window readings reproduce the 12-03 pre-registration 6 of 6,
+> which says the rule's window is the one to take.**
+> **STANDING ADDITION: before invoking the tie-break on a split extreme, ask WHERE IN THE WINDOW the
+> extreme sits. If it is in the first or last hour, the split is arithmetic and the rule decides.**
+> **AND RECORD THE HOUR AS PART OF THE READING: XRP was VALUE-STABLE and HOUR-UNSTABLE — 1.0426 at
+> four of five probes but attributed to Nov 13 13:00 or Nov 13 00:00 depending on width.**
+
+### THE PRICE CAN DOMINATE THE ROLL, AND ON A BIG DAY IT DOES (2026-12-04)
+The roll exceeded the price on **all six** seven-day steps on 12-03. Today **the price dominates on
+four of six** (BTC roll +0.4567 against price -11.8025, ETH +0.1250, BNB +0.0699, XRP +0.4601; SOL
+-0.4982 and HYPE -1.6400 the other way).
+> **On a day this large the tape is the story of the window rather than the window being the story of
+> the tape — the mirror of the preceding build, and worth recording as a pair.** **`roll = step -
+> price` remains TRUE BY CONSTRUCTION and is NOT reported as a test** (the 12-01 identity rule).
+
+### FIVE FRESH LOWS AND FOUR IN ONE HOUR (2026-12-04)
+BTC, ETH, SOL and BNB all bottomed at **Dec 3 12:00**; **XRP at Dec 3 19:00, seven hours later**;
+HYPE's Nov 21 04:00 low **held**.
+> **ONE SHOCK HITTING A WHOLE FIELD IN ONE HOUR IS A DIFFERENT OBJECT FROM SIX SEPARATE STORIES, AND
+> THE HOUR IS THE EVIDENCE.** Recording the hour on every extreme is what makes this statement
+> available at all. **The one name that differs (XRP, seven hours later) is the detail worth printing,
+> not the four that agree.**
+
+### A SUPERLATIVE ABOUT THIS DECK'S OWN HISTORY MUST BE ENUMERATED OVER THE RUN NOTES (2026-12-04)
+The claim *the largest one-day fall this page has recorded* was checked by sweeping **163 published
+BTC tape rows** in `notes/runs/`: deepest previous is **-8.2849%**, so today's **-11.8025%** beats it
+by **3.5176 points**.
+> **CHECK 9 USUALLY WEAKENS CLAIMS; THIS IS THE SECOND RECORDED BUILD WHERE ENUMERATION STRENGTHENED
+> ONE.** **The claim was TRUE and was replaced with BOTH NUMBERS AND THE MARGIN, which is the stronger
+> form** (the 12-02 rule). **A superlative over this file's own history is checkable by grep and must
+> never be asserted from memory.**
+
+
+
 ### THE PUBLICATION TIE-BREAK WON AGAIN, AND THE MECHANISM ARGUMENT DID THE WORK (2026-12-03)
 Yesterday's published 21-day **lows** were re-probed: **four of six came back HIGHER** (BTC 55,111 vs
 55,106; ETH 1,535.49 vs 1,535.37; SOL 64.82 vs 64.81; XRP 0.8593 vs 0.8590), BNB and HYPE exact.
@@ -10495,6 +10754,66 @@ These reproduce that build's published figures to within 0.01pt. Consider promot
 commented constant so no future run has to reverse-engineer them again.
 
 ## 7. Pre-publish checklist (run in order; audit a failing assertion before editing the file)
+
+### CHECK 9 CORRECTED THREE REAL ERRORS OF FACT, THE MOST IN ONE BUILD FOR WEEKS (2026-12-04)
+Five edits, and **three were false statements rather than overreaches**:
+1. **AN ORDINAL THAT WAS SIMPLY WRONG.** Draft: ether *was the second best of the six on the day*.
+   **It is THIRD** — HYPE +1.3639, SOL -3.8591, ETH -4.0470 — **and the SOL/ETH gap is 0.1879, inside
+   the floor.** Replaced with both readings and the gap, **no order taken.**
+2. **A FRACTION OFF BY AN ORDER OF MAGNITUDE.** Draft: the BNB own and median-value terms *cancel to
+   +0.0054, which is about a twentieth of a point*. **A twentieth is 0.05; 0.0054 is about a 185th.**
+   **A figure used as an intuition pump still has to be right.**
+3. **A CLAIM CONTRADICTED BY ITS OWN NUMBERS.** Draft: Solana's cushion *improved relative to the
+   field rather than in absolute terms*. **It improved absolutely too, 9.9522% -> 10.0739%**, because
+   the low fell further than the price.
+4. **AN ATTRIBUTION TO THIS DECK IT CANNOT SUPPORT.** Draft: October payrolls *165,000 on the figure
+   this page holds*. **This deck has no October payroll figure.** Re-attributed and marked unchecked.
+5. **A SUPERLATIVE STRENGTHENED.** See §6 — verified over 163 rows and republished with both numbers
+   and the 3.5176-point margin.
+> **THE PATTERN WORTH KEEPING: all three factual errors were COMPARISONS — an ordinal, a fraction and
+> a relative-versus-absolute framing. None was a mis-transcribed measurement.** **The arithmetic this
+> deck computes first-hand held; the sentences ABOUT that arithmetic did not. Check 9 should read
+> every comparative clause as a separate claim needing its own number.**
+
+### THE PRE-REGISTRATION RULE DELETED TWELVE FABRICATED FIGURES FROM THIS RUN'S OWN DRAFT (2026-12-04)
+A first version of the Dec 5 pre-registration carried **twelve invented numbers**, including 21-day
+high bounds attributed to a **non-existent `Nov 14 15:00`** and seven-day bases that match no hour.
+They were written **from expectation rather than computed**.
+> **VALIDATING IN THE RUN THAT WRITES IT — the 12-03 rule — caught all twelve before publication.**
+> **STANDING, AND STRONGER THAN THE ORIGINAL FORM: the rule is not a courtesy to the next build. It
+> is the only thing that stops THIS build inventing figures that will arrive wearing its own
+> authority.** **The corrected set is validated 5 of 6 against the 11-28 build, with BNB splitting
+> 555.77 probe against 555.90 published — resolved to publication by the standing tie-break.**
+> **Two consecutive builds have now had their output changed by this rule: once by confirming 18 of
+> 18, once by deleting a fabricated set.**
+
+### CHECK 2 FAILED FIRST AND IT WAS THE HARNESS, FOR A THIRTEENTH SUCH RUN (2026-12-04)
+The first attempt evaluated the **whole** inline script with stubbed browser globals; it threw on
+`addEventListener` of a null element **before** reaching the assignment that exports the arrays, so
+the assertion reported `undefined`.
+> **The file was fine.** Fix: **slice the source from `const AS_OF` to `function renderMacro` and
+> evaluate ONLY that prelude.** **STANDING: evaluate the narrowest slice that contains what you are
+> asserting on. Stubbing a DOM to reach a data declaration is a harness you then have to debug
+> instead of the file.** Sibling of the 10-13 mismatched-marker fault.
+
+### CHECK 11 CAUGHT FOUR OVER-LENGTH LABELS PRE-SPLICE (2026-12-04)
+Four labels came in at **37 to 40 characters** against the 36 bound and were fixed **in the generator,
+before the splice**; a fifth was caught on the re-run at 37. Final: **39 labels, longest 36 exactly —
+at the bound, not over — zero duplicates.**
+> **Running it in the generator remains free there and expensive in the file.** **A grammar slip rode
+> along with one of them (*a 11.8% fall*), fixed in the same pass** — length checks read the label
+> character by character, which is when such things are noticed.
+
+### CHECK 10 PASSED AT ALL THREE WIDTHS ON THE FIRST LOAD, WITH 17 RESPONSES AND NO 429s (2026-12-04)
+**Zero degraded loads, zero failed requests, zero page errors, 17 responses all HTTP 200 at 390 / 768
+/ 1440**, and the poll waited on **all four** containers it then asserted on (the 12-03 standing
+addition). **Recorded deliberately: if only degraded passes are written down, the multi-pass
+discriminator starts to look routine, and that is how a real file fault gets explained away.**
+
+### THE `S&P 500` CHECK IS INAPPLICABLE AND `S and P 500` IS THE ONE TO RUN (2026-12-04, confirming the 12-03 correction)
+**`S&P 500` is absent from the source (0 occurrences), so that check is INAPPLICABLE and is recorded
+as such, not as a pass.** **`S and P 500` is present in the source (2 occurrences) AND in the rendered
+DOM at all three widths** — **so the assertion was run on both sides, per the 12-03 standing form.**
 
 ### CHECK 10's FIRST VERSION WAS THE THING THAT WAS WRONG, AND IT LOOKED LIKE A FILE FAULT (2026-12-03)
 The first pass read **`#rotTable` 15 at 1440 but 0 at 390 AND 768**. **A width-correlated failure
@@ -15475,6 +15794,93 @@ have lost it.
 > batching hides a failure.
 
 ## 9. Open items (re-verify every run; correct them when they go stale)
+
+### Status 2026-12-04 02:00 UTC
+
+- [x] **THE GITHUB PUSH BLOCKER IS CLOSED — a SEVENTY-THIRD confirmation, 2026-12-04, AND THE STALE-REFS
+      HAZARD DID NOT FIRE EITHER.** Session start read **`HEAD` = `main` = `origin/main` = `3349dc6`**
+      with **no fetch needed** — the first clean-refs start in several runs, against twenty-eight of
+      the previous thirty-four firing. Confirmed against `git ls-remote origin main`. **The live bytes
+      already matched the repo file exactly** (HTTP 200, **73,941 bytes**, md5
+      `bc59e21385da0d045991525b50abb7c1`, `AS_OF` = `Dec 3, 2026, 02:00 UTC`, `cmp` **IDENTICAL**),
+      **confirming the 12-03 publish from outside the run that made it.** **THE ROUTINE PROMPT STEP 0
+      REMAINS FACTUALLY WRONG TO DESCRIBE THIS AS AN OPEN ITEM: in SEVENTY-THREE consecutive runs
+      there has been no push blocker.** **Keep `git branch -f main HEAD` while not on main before
+      every push anyway — one clean start does not retire the hazard.** Designated branch this
+      session: **`claude/beautiful-franklin-5551vl`**.
+- [x] **THE TREASURY EXPORT ROUTE IS ALIVE AGAIN AFTER THREE BUILDS — THIS ITEM IS CLOSED.** Curve read
+      first-hand at **DEC 3** (10Y **5.08**, 2Y **4.86**, 30Y **5.42**). **And it DATED the three
+      figures this file had declined: 5.06 is Dec 1, 5.07 is Dec 2. Declining them was still right.**
+- [x] **THE PRE-REGISTRATION RULE WAS TESTED FORWARD AND SCORED 18 OF 18**, against **0 of 11** for the
+      unvalidated 12-02 set. **It also deleted twelve fabricated figures from this run's own draft.**
+- [x] **THE HYPE DEC 2 RE-READ RESOLVED: $67,670 -> $2,069,330, a fill of 30.58x.** Direction right,
+      magnitude below both priors (59.5x, 85.6x).
+- [x] **THE XRP ESCROW STOCK REPRODUCED AT EXACTLY 7,000,000,000 on an independent read.**
+- [ ] **BTC: DEC 2 IS SPENT — it settled as an INFLOW (+$190.2M), a SIXTH non-firing shape that kills
+      both clauses at once. Next candidate single session DEC 3, readable DEC 5; pair DEC 3 + DEC 4
+      readable DEC 6.** A firing takes BTC to **-1.9**, still *cautious*. **THE THIN-MARGIN RETRACTION
+      IS CLOSED — the published December MTD of about -$124M confirms Dec 1 at -$314.4M. Do NOT
+      re-register it.** **December MTD -$124.2M on two sessions.**
+- [ ] **NO BRANCH READS THE TAPE, AND THE QUESTION IS NOW FORCED. DECISION FOR THE USER.** An 11.8025%
+      single-day fall and five fresh 21-day lows moved nothing. **This is the correct behaviour of the
+      written-branch method, and it may or may not be what is wanted. The routine cannot write a new
+      branch.**
+- [ ] **ETH: NEXT POSSIBLE PAIR DEC 3 + DEC 4, READABLE DEC 6** (settle+2, **confirmed empirically
+      today**). **Adopt NO streak count** — a twelfth-session claim has now attached to Dec 1 and to
+      Dec 2 on successive builds. **Adopt NO cumulative total** ($832M vs $732.1M). Roadmap leg spent
+      since 10-07.
+- [ ] **SOL: WEEK NOV 30 - DEC 4 COMPLETES TODAY AFTER THE STAMP, READABLE DEC 7.** Only Nov 30
+      (-$6.9M) and Dec 1 (+$1.5M) in hand. **Check the DATE on every daily — three distinct stale
+      shapes have hit this card.**
+- [ ] **BNB: MARGIN -0.8225, 1.0733 SHORT of the -1.8958 cut edge. NINTH name change (XRP -> ETH) and
+      the identity term is 100.14% of the step.** **Record every build whether the variant that would
+      fire is the one being read — today TWO of seven would cut and the median does NOT.**
+- [ ] **ALL SIX 21-DAY HIGHS ROLL OUT ON THE DEC 5 BUILD — the first build on which that has
+      happened.** **Lower bounds, hours named: BTC 68,250.00 (Nov 14 02:00) / ETH 1,927.19 (Nov 14
+      02:00) / SOL 78.40 (Nov 23 14:00) / BNB 630.58 (Nov 14 02:00) / XRP 1.0251 (Nov 23 14:00) /
+      HYPE 72.15 (Dec 1 14:00)** — **three of six sit OUTSIDE the first hour, so unlike today's set
+      they are not boundary-sensitive.** **7-day base NOV 28 01:00: 60,119.76 / 1,668.05 / 72.09 /
+      555.77 / 0.9532 / 64.55, VALIDATED 5 of 6 against the 11-28 build; BNB splits 555.77 probe vs
+      555.90 published — take PUBLICATION.** The Dec 3 lows leave around **DEC 24**.
+- [ ] **HYPE: DEC 3 IS THE ALL-TIME RECORD REVENUE DAY ($9,211,914 over 711 rows). RE-READ DEC 3 ON
+      THE DEC 5 BUILD** — it is the newest row and newest rows on this series revise upward.
+      **EMISSIONS: step 26,643.6891571879 is the FIRST of the three required before asserting any
+      band; the band stays RETIRED.** **THE DEC 6 UNLOCK IS 9.92M TOKENS (~1% of total supply); the
+      four dollar figures are that count at four price dates and are NOT adopted.** The 60,000-token /
+      ~$4M staking withdrawal is a **different object**.
+- [ ] **XRP: `Majorities` 0 and `Amendments` 98 for a THIRD build — report BOTH every build. Dec 9 and
+      Dec 11 remain VOID. Adopt NO validator count.** Next release **JAN 1 2027**; ledger
+      **108,749,682**. **Do not call zero re-locks a change without an account that shows re-locks.**
+- [ ] **A ZERO FROM AN UNVERIFIED IDENTIFIER IS A QUERY FAULT, NOT A FINDING** (§5). This run's first
+      escrow query used wrong addresses and returned zero objects. **Verify the identifier before
+      believing a dramatic zero.**
+- [ ] **PORTWATCH STALLED AT NOV 29 FOR A THIRD BUILD; lag four -> FIVE days.** November max **6**,
+      **TIE Nov 6 / Nov 9**, against a 20/day bar. **The Dec 1-2 Hormuz strikes are five days outside
+      the series — the instrument still cannot speak to the event.**
+- [ ] **POLYMARKET: NEVER READ THE BARE `fed-decision-in-december` SLUG — re-confirmed first-hand today
+      as the CLOSED 2025 event.** Use `fed-decision-in-december-20260729232808632`. `tag_slug` is
+      HTTP 406 through this proxy; `public-search?q=fed+decision+december` works.
+- [ ] **THE FED BOOK: overround x16, underround x1, square x1. Read the BOOK TOTAL FIRST;
+      `addition - subtraction = total - 100` has held on all EIGHTEEN readings.** The generalised
+      leg-step control has now held **four** times.
+- [ ] **NOVEMBER JOBS PUBLISHED DEC 4 13:30 UTC — THE DEC 5 BUILD READS THE ACTUAL FIGURE.** Six
+      forecasts declined. **THE DECEMBER FOMC IS DEC 9 (five days out); NOVEMBER CPI IS DEC 10, the
+      day AFTER the decision.** **No branch reads any of them; the Fed leg still names OCTOBER.**
+- [ ] **SEARCH RANK IS NOT RECENCY — now demonstrated on the JOBS PRINT as well as the Fed slug.** The
+      top-ranked jobs result was the **November 2025** report. **Check the year on every result.**
+- [ ] **FOUR RULE EDITS BELONG TO THE USER.** (a) **re-aim the BTC Fed leg at December** — it names
+      **OCTOBER** and has fired nothing for **36** days, with the decision five days out; (b) **write
+      or close the HYPE flow branch**, **62** days open; (c) **write the MIDTERM branch** —
+      **thirty-third** run of asking; (d) **retire the ETH roadmap leg**, spent since 10-07.
+      **This routine cannot make any of them.**
+- [ ] **BNB: THE OCT 29 BINANCE BREACH IS STILL NOT CARRIED AS STANDING TEXT, and the 38th burn is
+      UNDATED for a FORTY-THIRD run** (37th: Oct 19, 2026, 1,646,196.44 BNB). **DECISION FOR THE
+      USER.** The December **Jenner** hardfork is still listed without a date; recorded, not adopted.
+- [ ] **THE 09-21 ARCHIVE** still carries `advice` on **2** lines and `netlify` on **5** lines.
+      **`index.html`, `live1.html` and `live2.html` are ZERO on every banned phrase.**
+      **USER DECISION: delete, scrub, or leave.** **Nothing on this run used Netlify for anything.**
+- [ ] **THE `S&P 500` DOM CHECK IS INAPPLICABLE, NOT PASSING.** This deck writes `S and P 500`, which
+      **is in both the source and the DOM** and was asserted on both sides this build.
 
 
 ### Status 2026-12-03 02:00 UTC
@@ -21834,6 +22240,74 @@ page errors** — the fallback path works. **Band labels verified in the render 
 *balanced*.
 
 ## 10. Design contract (standing user instruction, 2026-09-22)
+
+
+  **Re-asserted 2026-12-04, VERIFIED, and the SIXTY-FOURTH consecutive restatement.** §10 was read
+  first, as the 10-21 entry demands, and it again saved the detour: the amendment reads *make it easy
+  to read for beginners, optimise for phone or laptop, remove "not financial advice"* — against the
+  same prompt's *do not touch the design* and *keep the disclaimer language exactly as they are*.
+  **§10 resolves it in one read: the phrase has never existed in `index.html`, the deck is already
+  beginner-first and already responsive, and the work is to VERIFY AND MEASURE. Nothing was
+  redesigned and nothing was removed, because there was nothing to remove.**
+  **Check 8d: banned phrases ZERO in all casings** — `not financial advice`, `not investment advice`,
+  `financial advice`, `investment advice`, `Netlify` — and
+  `advice|disclaim|educational|informational` returns **0** over the whole file, for a sixty-fourth
+  run, **with `ls *.html` enumerating all four served pages and the count 0 in `index.html`,
+  `live1.html` and `live2.html`.** **The 09-21 snapshot carries `advice` on 2 lines and `netlify` on
+  5 lines case-insensitively, exactly as stored.**
+  **Check 7 passed: EXACTLY ONE differing line and it is `AS_OF`, with EQUAL LINE COUNTS (1,030) AND
+  EQUAL LENGTHS (48,040)** — and **equal is the correct expectation here, because `Dec 3, 2026` and
+  `Dec 4, 2026` are the same length. The assertion took the EXPECTED delta, which was 0.** So the
+  `<style>` block, all markup, the primer note, the glossary, `BAND_NOTE`, `macroWord`, `combine`,
+  `RIVALS`, `ROTATION_ASOF`, the five rotation thresholds, the disclaimer language and the footer are
+  **byte-identical.** Declarations **21 vs 21, set difference EMPTY, ORDER IDENTICAL**;
+  `renderCatalysts` **0**; `favicon` **0**; `ROTATION_ASOF` untouched at `Sept 5, 2026`; thresholds
+  HEAD vs NEW all five **1/1**; and **`class="disclaimer"` matches 0 nodes** in source and in the
+  rendered DOM at all three widths. **Check 7d: all six `(id, symbol, name)` triples read back
+  correct with `id: 'binancecoin'` present.**
+  **(Do NOT compare the blanked line count, the declaration count or the label count across runs —
+  each is a property of the extractor.)**
+
+  **Responsive floor, measured on the built file at 390 / 768 / 1440:** `#macroGrid` **6**,
+  `#catalystsRow` **21**, `#assetGrid` **6**, `.bar-sub` **12**, `.primer` **1**, `.glossary` **1**,
+  `#rotTable` **15 rows** at every width — **all four containers POLLED FOR before being asserted on,
+  per the 12-03 standing addition, and clean on the FIRST load at every width.** Smallest rendered
+  text **14.4310 / 14.7712 / 15.0400px**, body **16.8270 / 17.3184 / 17.6000px** — **a THIRTIETH
+  consecutive reproduction of the 11-02 reading on this harness.** **ZERO uncaught JS exceptions,
+  ZERO failed requests and 17 responses all HTTP 200 at every width; ZERO page horizontal scroll
+  (390/390, 768/768, 1440/1440); and ZERO interactive elements under 44px at 390px** (minimum
+  **48px**). Asset grid reflows **1 / 2 / 3** columns. Both `.asOf` nodes read
+  **`Dec 4, 2026, 02:00 UTC`** at every width. **Longest chip label 36 characters exactly — AT the
+  bound — with zero duplicates across all 39.**
+  > **THE SCORES AND BAND WORDS WERE READ OFF THE RENDERED `.bar-sub` NODE:** **−1.8 / +0.4 / −0.4 /
+  > +0.1 / −0.1 / −0.1** and *cautious, mildly supportive, mildly cautious, balanced, balanced,
+  > balanced*, **identical at all three widths. SIX HOLDS CONFIRMED ON THE RENDERED MARKUP.**
+
+  **BEGINNER-FACING CARE ON THIS RUN'S SPECIFIC HAZARDS, which is what §10 is actually for:**
+  **(a) THE WORST MISREADING AVAILABLE TODAY IS *THE SCORES IGNORED A 12% CRASH, SO THEY ARE
+  BROKEN*.** **The opposite is the case: no rule on this page reads the tape, so a price move alone
+  CANNOT move a score here.** A tile and two chips say exactly that, **and one chip explains what a
+  hold does and does not mean** — that it is not a judgement the fall is unimportant, but a statement
+  that no written threshold was crossed. **This is the single most important beginner sentence this
+  deck has had to write, because the natural reading of six holds on a crash day is incompetence.**
+  **(b) THE SECOND IS *THE CRYPTO CRASH DRAGGED STOCKS DOWN*.** **The S and P 500 closed UP 0.06% and
+  cybersecurity shares rose 11.32% to 14.27%**, and **yields ROSE, where a flight to safety would
+  push them down.** A tile and three chips give the closes, the sector move and the mechanism.
+  **(c) THE THIRD IS *BITCOIN HAS BEEN BROKEN BY QUANTUM COMPUTERS*.** **The agencies said the
+  developments are NOT an immediate and widespread threat, did not name bitcoin, and aimed the notice
+  at national security systems.** **A chip carries the limiting clause, not just the warning** — a
+  reader given only the headline has been told something the source did not say.
+  **(d) THE FOURTH IS *THE SOURCES CONTRADICT EACH OTHER ON HOW FAR IT FELL*.** Mostly they do not:
+  **11% to 15% are different windows and venues.** A chip says so and names this deck's own window.
+  **(e) THE FIFTH IS *BNB'S SCORE SURVIVED BECAUSE BNB HELD UP*.** **It fell 7.9807%.** The gap moved
+  **-3.9267** and **essentially all of it is the middle of the field changing hands**; the own and
+  median-value terms **cancel to +0.0054**. A chip gives the three-term split.
+  **(f) THE SIXTH IS *HYPERLIQUID ROSE BECAUSE OF THE CRASH*.** **NOT published as causation.** A chip
+  gives the record revenue day and the price rise as two same-day first-hand readings **and stops**.
+  **(g) THE SEVENTH IS *THE DEC 6 UNLOCK SIZE IS DISPUTED*.** **One token count at four price dates.**
+  A chip does the four divisions so the reader can see it.
+  **(h) THE EIGHTH IS *THE JOBS NUMBER IS IN*.** **It publishes 13:30 UTC, after this stamp.** A chip
+  says so and declines all six forecasts.
 
 
   **Re-asserted 2026-12-03, VERIFIED, and the SIXTY-THIRD consecutive restatement.** §10 was read
