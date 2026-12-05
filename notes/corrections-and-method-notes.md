@@ -14,6 +14,55 @@ Sept 16 and Sept 21 builds plus this run's own verification. Keep it current.
 ## 1. Repository and publishing
 
 
+- **2026-12-05 publish, VERIFIED, AND IT IS A ONE-CUT BUILD ON THE LARGEST FLOW SESSION THIS DECK HAS
+  EVER READ.** **BTC -1.8 -> -1.9** on **DEC 3 settling at -$715.6M / -$715.61M / -$716M** against a
+  **-$300M** bar — **sixteenth firing, clearing by $415.6M, which is both the largest session and the
+  largest margin this leg has recorded** (previous: Oct 30, **-$643.33M** / **$343.33M**, beaten by
+  **$72.27M**). **THE BAND WORD DID NOT MOVE**; `macroWord(-1.9)` is *cautious*, the same word as
+  `macroWord(-1.8)`, read off the rendered `.bar-sub` node at 390 / 768 / 1440 as **−1.9 … cautious**.
+  Commit `a7dd650`, push `bf4a34c..a7dd650  HEAD -> main`, live md5
+  `dab5b8bb956e48009f80f1d68b6ab0d3` at **75,188 bytes**, `cmp` against the repo file **IDENTICAL**,
+  `AS_OF` = `Dec 5, 2026, 02:00 UTC`, and `HEAD` = `main` = designated branch = `a7dd650`, confirmed
+  against `git ls-remote origin main` (`a7dd6502b5322382dfc5c5cad31bbfac760c7177`). **Pages served the
+  new build on the SECOND 25-second poll** — poll 1 returned the Dec 4 bytes at 74,723, so the **never
+  report success on exit status alone** rule earned its keep for a **TWENTY-FOURTH consecutive run.**
+  **THE SERVED BYTES WERE CHECKED FIELD BY FIELD RATHER THAN INFERRED FROM THE COMMIT:** all six
+  `macroScore` values read back off the live file as **-1.9, 0.4, -0.4, 0.1, -0.1, -0.1** — **THE CUT
+  AND FIVE HOLDS CONFIRMED ON THE SERVED PAGE**; all six `(id, symbol)` pairs read back with
+  **`id: 'binancecoin'` present**; the banned-phrase grep re-run on the served bytes (**all six
+  counts 0**); `ROTATION_ASOF` read back **`Sept 5, 2026`**; both `class="asOf"` nodes present;
+  `class="disclaimer"` **0 nodes**; **39 `date:` fields**; and the page fetched **TWICE independently**
+  to the same md5. **ALL THREE OTHER SERVED PAGES WERE RE-FETCHED** — `live1.html` (60,579 B),
+  `live2.html` (61,535 B) and `signal-deck-2026-09-21-0100utc.html` (49,910 B) each HTTP 200 and `cmp`
+  **IDENTICAL**. **The designated branch was pushed to the same commit and is identical to `main`, so
+  there is no diff to open a pull request from and none was opened. The push to `main` was NOT
+  rejected.**
+  > **THE §9 HAZARD FIRED ON BOTH HALVES.** Session start read **`HEAD` = `bf4a34c`** with
+  > **`origin/main` AND local `main` BOTH STALE at `3349dc6`**; one `git fetch origin main` advanced
+  > `origin/main` (`3349dc6..bf4a34c`) and `git branch -f main HEAD` advanced the local ref.
+  > **The live bytes already matched the repo file exactly** (HTTP 200, **74,723 bytes**, md5
+  > `4719a18620212c0e106b495c845e2bae`, `AS_OF` = `Dec 4, 2026, 02:00 UTC`, `cmp` **IDENTICAL**),
+  > **which confirms the 12-04 publish from outside the run that made it. SEVENTY-FOURTH consecutive
+  > confirmation that there is no push blocker. The routine prompt step 0 is still factually wrong to
+  > describe this as an open item.** Designated branch this session:
+  > **`claude/beautiful-franklin-7goupp`**.
+  > **THE PRE-REGISTRATION RULE SCORED 18 OF 18 FOR A SECOND CONSECUTIVE BUILD**, and the 12-04
+  > **boundary-sensitivity FORECAST scored 6 of 6** — the first time that mechanism has been tested
+  > forward. **The BNB 7-day base split recurred exactly as predicted (probe 555.77 against published
+  > 555.90).** **A procedure that predicts its next observation continues to beat one that explains
+  > its last.**
+  > **THE CADENCE WAS ONE DAY AND THE CALENDAR WAS CHECKED FIRST.** Previous publish **2026-12-04
+  > 02:00 UTC**; this one **2026-12-05 02:00 UTC**. **A NEW SETTLED FLOW SESSION (Dec 3, on BOTH
+  > bitcoin and ether), THE NOVEMBER JOBS REPORT (published Dec 4 13:30 UTC, read first-hand from
+  > BLS), A NEW EQUITY SESSION (Dec 4), NO new Treasury row (the export still ends Dec 3) and NO new
+  > transit row (PortWatch stalled at Nov 29 a FOURTH time).** **So this build carries new sessions on
+  > three clocks and dead routes on two.**
+  > **THIS IS ALSO THE PROOF FOR THE APPENDED USER ASKS, FOR A FIFTEENTH RUN.** All four were already
+  > true, each re-measured first-hand, and check 7 proves nothing that delivers them was disturbed —
+  > **this build additionally compared the two untouched regions BYTE FOR BYTE (25,392 and 22,514
+  > chars) rather than inferring from the line diff.** See §10.
+
+
 - **2026-12-04 publish, VERIFIED, AND IT IS A SIX-HOLD BUILD ON THE LARGEST TAPE MOVE THIS DECK HAS
   EVER PUBLISHED.** **BTC fell 11.8025% in 24 hours and FIVE OF SIX NAMES SET FRESH 21-DAY LOWS, and
   NOT ONE SCORE MOVED**, because **no written leg reads the tape** — the enumerated legs are BTC
