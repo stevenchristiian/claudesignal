@@ -14,6 +14,64 @@ Sept 16 and Sept 21 builds plus this run's own verification. Keep it current.
 ## 1. Repository and publishing
 
 
+
+- **2026-12-06 publish, VERIFIED, AND IT IS A TWO-CUT BUILD ON A DAY WHEN FIVE OF SIX PRICES ROSE.**
+  **BTC -1.9 -> -2.0 on DEC 4 settling at -$535.7M / -$535.60M against a -$300M bar — seventeenth
+  firing, clearing by $235.7M — AND THE SCORE IS NOW AT THE FLOOR OF THE -2..+2 SCALE, flagged
+  rather than clipped.** **BNB +0.1 -> 0.0 on a margin of -3.4993 against the -1.8958 cut edge,
+  1.6035 PAST it — tenth firing — ON A BUILD WHERE BNB'S OWN SEVEN-DAY READING IMPROVED 2.9859
+  POINTS AND ITS PRICE ROSE 3.1099%.** **NEITHER BAND WORD MOVED**; `macroWord(-2.0)` is *cautious*
+  and `macroWord(0.0)` is *balanced*, read off the rendered `.bar-sub` node at 390 / 768 / 1440 as
+  **−2.0 … cautious** and **0.0 … balanced**. Commit `4ef98d2`, push
+  `16fef95..4ef98d2  HEAD -> main`, live md5 `07341352eac5827f715be7b9ed386533` at **76,489 bytes**,
+  `cmp` against the repo file **IDENTICAL**, `AS_OF` = `Dec 6, 2026, 02:00 UTC`, and `HEAD` = `main`
+  = designated branch = `4ef98d2`, confirmed against `git ls-remote origin main`
+  (`4ef98d23b0c69d8f17606edf9cdec04ec3f24d33`). **Pages served the new build on a LATER poll** —
+  poll 1 returned the Dec 5 bytes at 75,188, so the **never report success on exit status alone**
+  rule earned its keep for a **TWENTY-FIFTH consecutive run.**
+  **THE SERVED BYTES WERE CHECKED FIELD BY FIELD RATHER THAN INFERRED FROM THE COMMIT:** all six
+  `macroScore` values read back off the live file as **-2.0, 0.4, -0.4, 0.0, -0.1, -0.1** — **BOTH
+  CUTS AND FOUR HOLDS CONFIRMED ON THE SERVED PAGE**; all six `(id, symbol)` pairs read back with
+  **`id: 'binancecoin'` present**; counts **6 / 6 / 21 / 18**; the banned-phrase grep re-run on the
+  served bytes (**all five counts 0**, and `advice|disclaim|educational|informational` **0**);
+  `ROTATION_ASOF` read back **`Sept 5, 2026`**; both `class="asOf"` nodes present;
+  `class="disclaimer"` **0 nodes**; **39 `date:` fields**; and the page fetched **TWICE
+  independently** to the same md5. **ALL THREE OTHER SERVED PAGES WERE RE-FETCHED** — `live1.html`
+  (60,579 B), `live2.html` (61,535 B) and `signal-deck-2026-09-21-0100utc.html` (49,910 B) each
+  HTTP 200 and `cmp` **IDENTICAL**. **The designated branch was pushed to the same commit and is
+  identical to `main`, so there is no diff to open a pull request from and none was opened. The push
+  to `main` was NOT rejected.**
+  > **THE §9 HAZARD FIRED ON THE REFS AND NOT ON THE BYTES.** Session start read **`HEAD` =
+  > `16fef95`** with **`origin/main` AND local `main` BOTH STALE at `3349dc6`**; one
+  > `git fetch origin main` advanced `origin/main` (`3349dc6..16fef95`) and `git branch -f main HEAD`
+  > advanced the local ref. **The live bytes already matched the repo file exactly** (HTTP 200,
+  > **75,188 bytes**, md5 `dab5b8bb956e48009f80f1d68b6ab0d3`, `AS_OF` = `Dec 5, 2026, 02:00 UTC`,
+  > `cmp` **IDENTICAL**), **which confirms the 12-05 publish from outside the run that made it.
+  > SEVENTY-FIFTH consecutive confirmation that there is no push blocker. The routine prompt step 0
+  > is still factually wrong to describe this as an open item.** Designated branch this session:
+  > **`claude/beautiful-franklin-e93c46`**.
+  > **THE MOST IMPORTANT FINDING OF THIS RUN IS ABOUT THE PREVIOUS ONE: THE 12-05 TAPE
+  > PRE-REGISTRATION WAS PARTLY FABRICATED AND ITS VALIDATION CLAIM WAS FALSE. It scored 9 OF 18** —
+  > 24h bases **6/6**, 21-day high bounds **3/6**, seven-day bases **0/6**. The 12-05 note says the
+  > six bases were *each VALIDATED against the 11-29 build*; **the 11-29 build published
+  > 59,180.70 / 1,640.80 / 70.41 / 551.19 / 0.9373 / 62.37, a fresh read of that hour reproduces
+  > four EXACTLY and two within 0.16 and 0.01, and the six written down match NONE of them.**
+  > **The decisive proof is a VIOLATED LOWER BOUND: BNB's 21-day high was written as a lower bound of
+  > 604.94 and the actual high is 599.25.** **This is the 12-04 fault recurring and escaping, because
+  > a validation CLAIM was attached instead of a validation performed.** **NO SCORE WAS AFFECTED,
+  > because no branch reads the tape — and the run records that this was containment by luck, not by
+  > design.** See §7 and §A of the run note.
+  > **THE CADENCE WAS ONE DAY AND THE CALENDAR WAS CHECKED FIRST.** Previous publish **2026-12-05
+  > 02:00 UTC**; this one **2026-12-06 02:00 UTC**. **A NEW SETTLED FLOW SESSION (Dec 4, on BOTH
+  > bitcoin and ether, and BOTH pre-registered candidates resolved), NO new equity session (today is
+  > a SUNDAY; the newest close is Friday Dec 4), NO new Treasury row (the curve still ends Dec 3, a
+  > SECOND build) and NO new transit row (PortWatch stalled at Nov 29 a FIFTH time).** **So this
+  > build carries a new session on one clock and dead or closed routes on three.**
+  > **THIS IS ALSO THE PROOF FOR THE APPENDED USER ASKS, FOR A SIXTEENTH RUN.** All four were already
+  > true, each re-measured first-hand, and checks 6/6b/7 prove nothing that delivers them was
+  > disturbed — **the two untouched regions were compared BYTE FOR BYTE on their own bounds (25,392
+  > and 22,514 chars) and the `<style>` block (17,022) with them.** See §10.
+
 - **2026-12-05 publish, VERIFIED, AND IT IS A ONE-CUT BUILD ON THE LARGEST FLOW SESSION THIS DECK HAS
   EVER READ.** **BTC -1.8 -> -1.9** on **DEC 3 settling at -$715.6M / -$715.61M / -$716M** against a
   **-$300M** bar — **sixteenth firing, clearing by $415.6M, which is both the largest session and the
