@@ -13,8 +13,7 @@ Sept 16 and Sept 21 builds plus this run's own verification. Keep it current.
 
 ## 1. Repository and publishing
 
-- **2026-12-07 publish, PENDING VERIFICATION AT THE TIME THIS LINE WAS WRITTEN — see the appended
-  verification block below.** **ONE CUT: SOL -0.4 -> -0.5 on the completed NOV 30 - DEC 4 week
+- **2026-12-07 publish, VERIFIED.** **ONE CUT: SOL -0.4 -> -0.5 on the completed NOV 30 - DEC 4 week
   settling at ~-$5.4M against a +$5M bar, missing by ~$10.4M — NINTH firing — ON A BUILD WHERE
   SOLANA ROSE 3.7220% AND ITS OWN SEVEN-DAY READING IMPROVED 2.1366 POINTS.** Five holds.
   `macroWord(-0.5)` is *mildly cautious*, **the same word as -0.4**, read off the rendered
@@ -42,6 +41,26 @@ Sept 16 and Sept 21 builds plus this run's own verification. Keep it current.
   > Dec 4); NO new Treasury row (curve still ends Dec 3, a THIRD build); NO new transit row
   > (PortWatch stalled at Nov 29 a SIXTH build).** **One live clock and four dead or closed routes.**
   > **THIS IS ALSO THE PROOF FOR THE APPENDED USER ASKS, FOR A SEVENTEENTH RUN.** See §10.
+
+  **VERIFICATION, PERFORMED AFTER THE PUSH AND NOT INFERRED FROM IT.** Commit `aa4e418`, push
+  `11e5773..aa4e418  HEAD -> main`, live md5 `52b56b1ff05b0173a286ec87cc48635d` at **74,976 bytes**,
+  `cmp` against the repo file **IDENTICAL**, `AS_OF` = `Dec 7, 2026, 02:00 UTC`, and **`HEAD` =
+  `main` = designated branch = `aa4e418`**, confirmed against `git ls-remote`
+  (`aa4e4181d9a8f66b288e5f782313c5d1b2fa2ef4` on BOTH refs). **Pages served the new build on a LATER
+  poll** — poll 1 returned the Dec 6 bytes at **76,489**, so the **never report success on exit
+  status alone** rule earned its keep for a **TWENTY-SIXTH consecutive run.**
+  **THE SERVED BYTES WERE CHECKED FIELD BY FIELD RATHER THAN INFERRED FROM THE COMMIT:** all six
+  `macroScore` values read back off the live file as **-2.0, 0.4, -0.5, 0.0, -0.1, -0.1** — **THE
+  CUT AND FIVE HOLDS CONFIRMED ON THE SERVED PAGE**; all six `(id, symbol)` pairs read back with
+  **`id: 'binancecoin'` present**; counts **6 / 6 / 39 date fields**; the banned-phrase grep re-run
+  on the served bytes (**all five counts 0**, and `advice|disclaim|educational|informational`
+  **0**); `ROTATION_ASOF` read back **`Sept 5, 2026`**; both `class="asOf"` nodes present;
+  `class="disclaimer"` **0 nodes**; and the page fetched **TWICE independently** to the same md5.
+  **ALL THREE OTHER SERVED PAGES WERE RE-FETCHED** — `live1.html` (60,579 B), `live2.html`
+  (61,535 B) and `signal-deck-2026-09-21-0100utc.html` (49,910 B) each HTTP 200 and `cmp`
+  **IDENTICAL**. **The designated branch was pushed to the same commit and is identical to `main`,
+  so there is no diff to open a pull request from and none was opened. The push to `main` was NOT
+  rejected.**
 
 
 
