@@ -39,6 +39,26 @@ Sept 16 and Sept 21 builds plus this run's own verification. Keep it current.
   > build).** **Four live clocks and three dead or closed routes.**
   > **THIS IS ALSO THE PROOF FOR THE APPENDED USER ASKS, FOR AN EIGHTEENTH RUN.** See §10.
 
+  **VERIFICATION, PERFORMED AFTER THE PUSH AND NOT INFERRED FROM IT.** Commit `97a89db`, push
+  `51ab9ef..97a89db  HEAD -> main`, live md5 `eea3966e420c679190af5370bf2770af` at **73,233 bytes**,
+  `cmp` against the repo file **IDENTICAL**, `AS_OF` = `Dec 8, 2026, 02:00 UTC`, and **`HEAD` =
+  `main` = designated branch = `97a89db`**, confirmed against `git ls-remote`
+  (`97a89dbf11bffd4553280e679d8ea26293a49b2f` on BOTH refs). **Pages served the new build on the
+  THIRD poll** — polls 1 and 2 returned the Dec 7 bytes at **74,976** — so the **never report
+  success on exit status alone** rule earned its keep for a **TWENTY-SEVENTH consecutive run.**
+  **THE SERVED BYTES WERE CHECKED FIELD BY FIELD RATHER THAN INFERRED FROM THE COMMIT:** all six
+  `macroScore` values read back off the live file as **-2.0, 0.4, -0.5, 0.0, -0.1, -0.1** — **SIX
+  HOLDS CONFIRMED ON THE SERVED PAGE**; all six `(id, symbol)` pairs read back with
+  **`id: 'binancecoin'` present**; counts **6 / 6 / 39 chips / 39 date fields**; the banned-phrase
+  grep re-run on the served bytes (**all five counts 0**, and
+  `advice|disclaim|educational|informational` **0**); `ROTATION_ASOF` read back **`Sept 5, 2026`**;
+  both `class="asOf"` nodes present; `class="disclaimer"` **0 nodes**; and the page fetched **TWICE
+  independently** to the same md5. **ALL THREE OTHER SERVED PAGES WERE RE-FETCHED** — `live1.html`
+  (60,579 B), `live2.html` (61,535 B) and `signal-deck-2026-09-21-0100utc.html` (49,910 B) each
+  HTTP 200 and `cmp` **IDENTICAL**. **The designated branch was pushed to the same commit and is
+  identical to `main`, so there is no diff to open a pull request from and none was opened. The push
+  to `main` was NOT rejected.**
+
 - **2026-12-07 publish, VERIFIED.** **ONE CUT: SOL -0.4 -> -0.5 on the completed NOV 30 - DEC 4 week
   settling at ~-$5.4M against a +$5M bar, missing by ~$10.4M — NINTH firing — ON A BUILD WHERE
   SOLANA ROSE 3.7220% AND ITS OWN SEVEN-DAY READING IMPROVED 2.1366 POINTS.** Five holds.
